@@ -1,0 +1,215 @@
+.itinerary {
+  animation: fadeIn 0.5s ease-in;
+}
+
+.itinerary-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.itinerary-header h2 {
+  font-size: 2.5rem;
+  color: var(--forest-green);
+  margin-bottom: 0.5rem;
+}
+
+.itinerary-subtitle {
+  font-size: 1.1rem;
+  color: var(--dark-green);
+  opacity: 0.7;
+}
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 30px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: linear-gradient(to bottom, var(--terracotta), var(--sand));
+  opacity: 0.3;
+}
+
+.day-card {
+  position: relative;
+  margin-bottom: 2rem;
+  padding-left: 80px;
+  animation: slideInLeft 0.5s ease-out;
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.day-marker {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sand), var(--terracotta));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 15px rgba(200, 122, 93, 0.3);
+  z-index: 2;
+}
+
+.day-number {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: white;
+  text-align: center;
+}
+
+.day-content {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 15px rgba(45, 71, 57, 0.08);
+  border: 1px solid rgba(45, 71, 57, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.day-content:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 20px rgba(200, 122, 93, 0.12);
+}
+
+.day-card.special .day-marker {
+  background: linear-gradient(135deg, #c41e3a, #165b33);
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 4px 15px rgba(196, 30, 58, 0.3);
+  }
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 6px 20px rgba(196, 30, 58, 0.5);
+  }
+}
+
+.day-card.important .day-content {
+  border-left: 4px solid var(--terracotta);
+}
+
+.day-header h3 {
+  font-size: 0.95rem;
+  color: var(--terracotta);
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.day-header h4 {
+  font-size: 1.5rem;
+  color: var(--forest-green);
+  margin-bottom: 0.75rem;
+}
+
+.location-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--light-cream), var(--sand));
+  color: var(--dark-green);
+  padding: 0.4rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.activities-list {
+  list-style: none;
+  margin: 1.5rem 0 1rem;
+}
+
+.activities-list li {
+  padding: 0.75rem 0;
+  padding-left: 1.75rem;
+  position: relative;
+  color: var(--dark-green);
+  line-height: 1.6;
+  border-bottom: 1px solid rgba(45, 71, 57, 0.05);
+}
+
+.activities-list li:last-child {
+  border-bottom: none;
+}
+
+.activities-list li::before {
+  content: '•';
+  position: absolute;
+  left: 0.5rem;
+  color: var(--terracotta);
+  font-size: 1.2rem;
+  line-height: 1.6;
+}
+
+.activities-list li.warning {
+  color: #d97706;
+  font-weight: 500;
+}
+
+.activities-list li.warning::before {
+  content: '⚠️';
+  font-size: 1rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 1rem;
+}
+
+.badge.confirmed {
+  background: linear-gradient(135deg, #059669, #10b981);
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+  
+  .day-card {
+    padding-left: 65px;
+  }
+  
+  .day-marker {
+    width: 50px;
+    height: 50px;
+  }
+  
+  .day-number {
+    font-size: 0.7rem;
+  }
+  
+  .day-content {
+    padding: 1.5rem;
+  }
+  
+  .day-header h4 {
+    font-size: 1.25rem;
+  }
+}
