@@ -4,7 +4,7 @@ import { sydneyNotices } from '../data/trip'
 function SydneyNotices() {
   return (
     <section className="watch-section" aria-label="Sydney booking facts">
-      <h2>Sydney — three things to get right</h2>
+      <h2>Sydney — what to get right</h2>
       <p className="watch-intro">
         From the operator emails and the calendar. These are the facts that decide the Sydney days.
       </p>

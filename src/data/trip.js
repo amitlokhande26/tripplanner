@@ -10,6 +10,10 @@ export const sydneyNotices = [
   {
     title: 'Avis — 10:30 pm pickup, counter closes 11:00 pm',
     body: 'Collect the RAV4 Hybrid at the Sydney Airport terminal on 22 December at 10:30 pm (confirmation 31696573AU6). The counter is open 6:00 am–11:00 pm, so the pickup sits 30 minutes before close. The cruise should be back by about 8:15 pm; leave the wharf promptly and aim to reach Avis by 10:00 pm.'
+  },
+  {
+    title: 'Overnight parking — Wilson, 383 Kent Street',
+    body: 'After the airport pickup, park the Avis car at Wilson Parking, 383 Kent Street, a short walk from the apartment at 355 Kent Street. It is open all day and the clearance is 2.10 m. The Tuesday night rate (from $17 online, $22 at the gate) needs an exit before 6:00 am. An 8:00 am departure on 23 December is outside that rate, so prepay a stay that covers it, or leave before 6:00 am. This park is not booked yet.'
   }
 ]
 
@@ -31,7 +35,7 @@ export const itineraryDays = [
       { time: 'Evening', text: 'Dinner and rest. Check-out on 23 December is before 10:00 am.' }
     ],
     notes: [
-      'A calendar reminder is set for 16 December: collect the lockbox code and ask whether the Avis car can park overnight on 22 December.'
+      'A calendar reminder is set for 16 December to collect the lockbox code. Overnight parking for the Avis car is Wilson Parking at 383 Kent Street, not the apartment.'
     ]
   },
   {
@@ -95,11 +99,13 @@ export const itineraryDays = [
       { time: '6:25–6:30 pm', text: 'Aquarium Wharf, beside SEA LIFE and WILD LIFE. The wharf is public and has no cruise signage. Be there 15–20 minutes before departure.' },
       { time: '6:45 pm', text: 'Golden Glow Sunset Harbour Cruise, Prestige Harbour Cruises. Order RHJQG0G. Four adults. Paid A$308.18. About 90 minutes, back around 8:15 pm.' },
       { time: 'After 8:15 pm', text: 'Straight from the wharf to Sydney Airport.' },
-      { time: '10:30 pm', text: 'Avis pickup. Toyota RAV4 Hybrid or similar, automatic. Estimated total A$404.45. Unlimited kilometres. Loss Damage Waiver included. Excess Reduction declined. Phone +61 2 9353 9000.', warning: true }
+      { time: '10:30 pm', text: 'Avis pickup. Toyota RAV4 Hybrid or similar, automatic. Estimated total A$404.45. Unlimited kilometres. Loss Damage Waiver included. Excess Reduction declined. Phone +61 2 9353 9000.', warning: true },
+      { time: 'After pickup', text: 'Drive to Wilson Parking, 383 Kent Street. A second entry is at 170 Sussex Street, opposite the Hyatt Regency. Height clearance 2.10 m. Open all day. This is the overnight park, a short walk from 355 Kent Street. It is not booked yet.', warning: true }
     ],
     notes: [
       'A drinks package is A$30 a person, A$120 for four, on top of the A$308.18.',
-      'Return the car at Gold Coast Airport on 29 December at 10:30 am. Ask the apartment host whether it can park overnight from 22 to 23 December.'
+      'Wilson’s Tuesday night rate is entry after 5:00 pm and exit before 6:00 am: from $17 online, or $22 at the gate. Leaving at 8:00 am on Wednesday is after that cutoff, so casual rates apply unless you prepay a stay that covers an 8:00 am exit, or leave before 6:00 am. Prepay does not reserve a bay.',
+      'Return the car at Gold Coast Airport on 29 December at 10:30 am.'
     ]
   },
   {
@@ -112,7 +118,7 @@ export const itineraryDays = [
       'The Safari Tour is confirmed for Amit, Ashwini and Vasudeo. Alka’s ticket was cancelled and a A$69 refund was processed on 21 November. The bikes are single-rider only, and the dunes are restricted land, so she stays with the car. Call 02 4965 0007 to confirm parking and waiting at 2130 Nelson Bay Road. The Avis car is already with you from Tuesday night.'
     ],
     schedule: [
-      { time: 'Before 8:00 am', text: 'Pack and leave Kent Street. Checkout is before 10:00 am. An 8:00 am departure leaves more room than 8:30 am for Christmas traffic.' },
+      { time: 'Before 8:00 am', text: 'Pack, collect the Avis car from Wilson Parking at 383 Kent Street, and leave. Checkout at the apartment is before 10:00 am. An 8:00 am departure leaves more room than 8:30 am for Christmas traffic. The Wilson night rate only covers an exit before 6:00 am.' },
       { time: 'About 11:00 am', text: 'Quad Bike King, 2130 Nelson Bay Road, Williamtown NSW 2318. Reference Q055592.' },
       { time: '11:30 am', text: 'Required check-in. The transfer vehicles leave on time. Be there 30 minutes before the tour.', warning: true },
       { time: '12:00 pm', text: 'Safari Tour. The three riders complete the online training and waiver beforehand, about 15 minutes, and bring photo ID and closed shoes. Long pants, sunglasses, sunscreen and water are worth packing. Helmets and wet-weather gear are provided if needed.' },
@@ -230,7 +236,7 @@ export const confirmedBookings = [
       '4 nights · check-in after 2:00 pm · check-out before 10:00 am',
       'Agoda booking ID: 2058079471',
       '⚠️ Lockbox code comes from the host. The arrival guide opens about 16 December.',
-      '⚠️ Overnight parking for the Avis car on 22 December is still to confirm with the host.'
+      'Overnight parking on 22 December is Wilson Parking, 383 Kent Street, not this apartment.'
     ],
     price: '$1,312.34',
     status: 'Paid',
@@ -359,19 +365,6 @@ export const scheduledPayments = [
 
 export const requiresConfirmation = [
   {
-    category: 'Accommodation',
-    name: 'Overnight parking at the Sydney apartment',
-    date: '22–23 December 2026',
-    details: [
-      'The Avis car arrives back from the airport late on 22 December.',
-      'The apartment booking does not confirm overnight parking.',
-      'Ask the host when you collect the lockbox code on about 16 December.'
-    ],
-    price: 'Ask host',
-    status: 'Needs Confirmation',
-    icon: '🅿️'
-  },
-  {
     category: 'Activity',
     name: 'Alka waiting at Quad Bike King',
     date: '23 December 2026',
@@ -400,6 +393,22 @@ export const requiresConfirmation = [
 
 export const notBooked = [
   {
+    category: 'Parking',
+    name: 'Wilson Parking — 383 Kent Street',
+    date: 'Night of 22 December 2026',
+    details: [
+      '383 Kent Street, Sydney NSW 2000. Entry also at 170 Sussex Street, opposite the Hyatt Regency.',
+      'For the Avis car after the 10:30 pm airport pickup. A short walk from 355 Kent Street.',
+      'Open all day. Height clearance 2.10 m.',
+      'Tuesday night rate: enter after 5:00 pm, exit before 6:00 am. From $17 online, $22 at the gate.',
+      '⚠️ An 8:00 am exit on 23 December is after 6:00 am, so that night rate does not apply.',
+      'Prepay does not reserve a bay.'
+    ],
+    price: 'Not booked',
+    status: 'Not Booked',
+    icon: '🅿️'
+  },
+  {
     category: 'Transport',
     name: 'Sydney Airport to Kent Street',
     date: '19 December 2026',
@@ -407,6 +416,7 @@ export const notBooked = [
       'Four adults and the luggage.',
       'Nothing is booked for this transfer.'
     ],
+    status: 'Not Booked',
     icon: '🚕'
   },
   {
@@ -414,6 +424,7 @@ export const notBooked = [
     name: 'Sea World',
     date: '26 December 2026',
     details: ['Full day', 'Gold Coast'],
+    status: 'Not Booked',
     icon: '🐬'
   },
   {
@@ -421,6 +432,7 @@ export const notBooked = [
     name: 'Warner Bros. Movie World',
     date: '27 December 2026',
     details: ['Full day', 'Gold Coast'],
+    status: 'Not Booked',
     icon: '🎬'
   }
 ]
@@ -437,14 +449,15 @@ export const knownCosts = [
 ]
 
 export const budgetNote =
-  'Avis A$404.45 is the estimated total on confirmation 31696573AU6, with a pre-authorisation at pickup. Taronga A$320 is the automatic charge on 17 December. The 3 Attraction Pass is purchased, and its price was not on the summary used here, so it is not in this total. Quad Bike King is confirmed for three riders. The A$69 refund for Alka’s cancelled ticket is not subtracted here, because the original quad fare was never in this list.'
+  'Avis A$404.45 is the estimated total on confirmation 31696573AU6, with a pre-authorisation at pickup. Taronga A$320 is the automatic charge on 17 December. The 3 Attraction Pass is purchased, and its price was not on the summary used here, so it is not in this total. Quad Bike King is confirmed for three riders. The A$69 refund for Alka’s cancelled ticket is not subtracted here, because the original quad fare was never in this list. Wilson Parking at 383 Kent Street is the overnight plan for 22 December and is not booked, so it is not in this total either.'
 
 export const checklistCategories = [
   {
     id: 1,
     category: 'Sydney — remaining actions',
     items: [
-      { id: 101, text: '16 Dec — Open the Agoda arrival guide, get the lockbox code for Unit 1103, and ask the host about overnight parking for the Avis car', completed: false },
+      { id: 101, text: '16 Dec — Open the Agoda arrival guide and get the lockbox code for Unit 1103', completed: false },
+      { id: 108, text: 'Before 22 Dec — Prepay Wilson Parking at 383 Kent Street for the Avis car. The night rate needs an exit before 6:00 am; an 8:00 am exit on 23 Dec needs another product', completed: false },
       { id: 102, text: '17 Dec — Check the A$320 Taronga charge on the card ending 1003, then download all four tickets', completed: false },
       { id: 103, text: 'Before 23 Dec — Amit, Ashwini and Vasudeo complete the Quad Bike King training video and waiver', completed: false },
       { id: 104, text: 'Call Quad Bike King on 02 4965 0007 and confirm Alka can wait in the car at 2130 Nelson Bay Road, and where to park', completed: false },
@@ -482,7 +495,7 @@ export const checklistCategories = [
     category: 'On The Road',
     items: [
       { id: 401, text: '22 Dec — Aquarium Wharf by 6:25 pm. Cruise 6:45–8:15 pm, then straight to Avis for a 10:00 pm target', completed: false },
-      { id: 402, text: '23 Dec — Leave Kent Street around 8:00 am. Quad check-in 11:30 am, tour at noon', completed: false },
+      { id: 402, text: '23 Dec — Collect the Avis car from Wilson at 383 Kent Street, then leave around 8:00 am. Quad check-in 11:30 am, tour at noon', completed: false },
       { id: 403, text: 'Closed shoes, photo ID and long pants for the three riders', completed: false },
       { id: 404, text: 'Watch for Paula’s late check-in SMS on 23 Dec', completed: false },
       { id: 405, text: 'Reconfirm the RAV4 Hybrid fits Palmerston Tower’s undercover space', completed: false },
