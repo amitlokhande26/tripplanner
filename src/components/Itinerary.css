@@ -19,6 +19,76 @@
   opacity: 0.7;
 }
 
+.itinerary {
+  scroll-margin-top: 4.75rem;
+}
+
+.day-jump {
+  position: sticky;
+  top: 3.65rem;
+  z-index: 40;
+  display: flex;
+  gap: 0.55rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  margin: 0 -0.25rem 1.5rem;
+  padding: 0.55rem 0.25rem 0.7rem;
+  background: var(--warm-cream);
+  box-shadow: 0 10px 12px -10px rgba(45, 71, 57, 0.35);
+}
+
+.day-jump::-webkit-scrollbar {
+  display: none;
+}
+
+.day-chip {
+  flex: 0 0 auto;
+  width: 9.4rem;
+  text-align: left;
+  border: 1px solid rgba(45, 71, 57, 0.14);
+  background: white;
+  border-radius: 12px;
+  padding: 0.55rem 0.7rem 0.6rem;
+  cursor: pointer;
+  box-shadow: 0 1px 6px rgba(45, 71, 57, 0.06);
+}
+
+.day-chip-date {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+}
+
+.day-chip-title {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.82rem;
+  line-height: 1.3;
+  color: var(--forest-green);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.day-chip.active {
+  background: var(--forest-green);
+  border-color: var(--forest-green);
+}
+
+.day-chip.active .day-chip-date,
+.day-chip.active .day-chip-title {
+  color: var(--warm-cream);
+}
+
+.day-chip:focus-visible {
+  outline: 2px solid var(--terracotta);
+  outline-offset: 2px;
+}
+
 .timeline {
   position: relative;
   max-width: 900px;
@@ -256,6 +326,16 @@
   line-height: 1.55;
   color: var(--dark-green);
   opacity: 0.85;
+}
+
+@media (max-width: 480px) {
+  .day-jump {
+    top: 4.35rem;
+  }
+
+  .day-chip {
+    width: 8.2rem;
+  }
 }
 
 @media (max-width: 768px) {
