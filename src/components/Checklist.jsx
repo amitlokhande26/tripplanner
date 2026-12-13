@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react'
 import './Checklist.css'
 import { checklistCategories } from '../data/trip'
 
-const CHECKLIST_KEY = 'tripChecklist-v2'
+const CHECKLIST_KEY = 'tripChecklist-v4'
 
 function Checklist() {
   const [checklist, setChecklist] = useState(checklistCategories)

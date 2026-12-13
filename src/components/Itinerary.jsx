@@ -1,19 +1,59 @@
+import { useState } from 'react'
 import './Itinerary.css'
-import SydneyNotices from './SydneyNotices'
+import SydneyNotices, { GoldCoastNotices } from './SydneyNotices'
 import { itineraryDays } from '../data/trip'
 
 function Itinerary() {
+  const [selected, setSelected] = useState(null)
+
+  function selectDay(index) {
+    setSelected(index)
+    document.getElementById('itinerary-top')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
+
+  const visibleDays = itineraryDays
+    .map((day, index) => ({ day, index }))
+    .filter(({ index }) => selected === null || index === selected)
+
   return (
-    <div className="itinerary">
+    <div className="itinerary" id="itinerary-top">
       <div className="itinerary-header">
         <h2>Day-by-Day Itinerary</h2>
-        <p className="itinerary-subtitle">11 days exploring Australia's east coast</p>
+        <p className="itinerary-subtitle">Pick a day, or keep the full 11-day trip</p>
       </div>
 
-      <SydneyNotices />
+      <nav className="day-jump" aria-label="Jump to a day">
+        <button
+          type="button"
+          className={`day-chip ${selected === null ? 'active' : ''}`}
+          aria-pressed={selected === null}
+          aria-label="All days, full trip"
+          onClick={() => selectDay(null)}
+        >
+          <span className="day-chip-kicker">All</span>
+          <span className="day-chip-date">11 days</span>
+        </button>
+        {itineraryDays.map((day, index) => (
+          <button
+            key={day.date}
+            type="button"
+            className={`day-chip ${selected === index ? 'active' : ''}`}
+            aria-pressed={selected === index}
+            aria-label={`Day ${index + 1}, ${day.date}, ${day.title}`}
+            onClick={() => selectDay(index)}
+          >
+            <span className="day-chip-kicker">Day {index + 1}</span>
+            <span className="day-chip-date">{day.date.replace(' Dec', '')}</span>
+            <span className="day-chip-title">{day.title}</span>
+          </button>
+        ))}
+      </nav>
+
+      {selected === null && <SydneyNotices />}
+      {selected === null && <GoldCoastNotices />}
 
       <div className="timeline">
-        {itineraryDays.map((day, index) => (
+        {visibleDays.map(({ day, index }) => (
           <div key={day.date} className={`day-card ${day.special ? 'special' : ''} ${day.important ? 'important' : ''}`}>
             <div className="day-marker">
               <span className="day-number">Day {index + 1}</span>

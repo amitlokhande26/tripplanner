@@ -1,5 +1,5 @@
 import './Overview.css'
-import SydneyNotices from './SydneyNotices'
+import SydneyNotices, { GoldCoastNotices } from './SydneyNotices'
 
 function Overview() {
   return (
@@ -46,6 +46,7 @@ function Overview() {
       </div>
 
       <SydneyNotices />
+      <GoldCoastNotices />
 
       <div className="route-section">
         <h2>The Route</h2>
@@ -150,7 +151,7 @@ function Overview() {
           <div className="highlight-card">
             <div className="highlight-emoji">🎢</div>
             <h4>Theme Parks</h4>
-            <p>Sea World and Warner Bros. Movie World</p>
+            <p>Sea World and Movie World share Boxing Day. Paradise Country follows the boat on Sunday.</p>
           </div>
           <div className="highlight-card">
             <div className="highlight-emoji">🌊</div>
