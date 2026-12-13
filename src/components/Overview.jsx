@@ -1,4 +1,5 @@
 import './Overview.css'
+import SydneyNotices from './SydneyNotices'
 
 function Overview() {
   return (
@@ -44,6 +45,8 @@ function Overview() {
         </div>
       </div>
 
+      <SydneyNotices />
+
       <div className="route-section">
         <h2>The Route</h2>
         <div className="route-map">
@@ -59,7 +62,7 @@ function Overview() {
             <span className="route-dot">🏙️</span>
             <div className="route-details">
               <h4>Sydney</h4>
-              <p>4 nights • Icons & harbour</p>
+              <p>4 nights • Zoo, city and a sunset cruise</p>
             </div>
           </div>
           <div className="route-line"></div>
@@ -67,7 +70,7 @@ function Overview() {
             <span className="route-dot">🏜️</span>
             <div className="route-details">
               <h4>Stockton Sand Dunes</h4>
-              <p>Quad biking adventure</p>
+              <p>Quad bikes · 3 riders</p>
             </div>
           </div>
           <div className="route-line"></div>
@@ -127,7 +130,7 @@ function Overview() {
           <div className="highlight-card">
             <div className="highlight-emoji">🦘</div>
             <h4>Taronga Zoo</h4>
-            <p>Meet Australia's iconic wildlife with stunning harbour views</p>
+            <p>Sunday 20 December. A$320 charges on 17 December, and the four tickets follow that payment.</p>
           </div>
           <div className="highlight-card">
             <div className="highlight-emoji">🏖️</div>
@@ -137,7 +140,7 @@ function Overview() {
           <div className="highlight-card">
             <div className="highlight-emoji">🏍️</div>
             <h4>Quad Biking</h4>
-            <p>Adventure through Stockton's massive sand dunes</p>
+            <p>Confirmed for Amit, Ashwini and Vasudeo on 23 December. Alka’s ticket was cancelled.</p>
           </div>
           <div className="highlight-card">
             <div className="highlight-emoji">🎄</div>
