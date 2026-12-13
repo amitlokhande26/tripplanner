@@ -1,23 +1,13 @@
-import { useRef, useState } from 'react'
+import { useState } from 'react'
 import './Itinerary.css'
 import SydneyNotices, { GoldCoastNotices } from './SydneyNotices'
 import { itineraryDays } from '../data/trip'
 
 function Itinerary() {
   const [selected, setSelected] = useState(null)
-  const scrollerRef = useRef(null)
-  const chipRefs = useRef({})
 
   function selectDay(index) {
     setSelected(index)
-    const chip = chipRefs.current[index ?? 'all']
-    const scroller = scrollerRef.current
-    if (chip && scroller) {
-      scroller.scrollTo({
-        left: chip.offsetLeft - (scroller.clientWidth - chip.offsetWidth) / 2,
-        behavior: 'smooth'
-      })
-    }
     document.getElementById('itinerary-top')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
   }
 
@@ -29,29 +19,30 @@ function Itinerary() {
     <div className="itinerary" id="itinerary-top">
       <div className="itinerary-header">
         <h2>Day-by-Day Itinerary</h2>
-        <p className="itinerary-subtitle">11 days exploring Australia's east coast</p>
+        <p className="itinerary-subtitle">Pick a day, or keep the full 11-day trip</p>
       </div>
 
-      <nav className="day-jump" aria-label="Jump to a day" ref={scrollerRef}>
+      <nav className="day-jump" aria-label="Jump to a day">
         <button
           type="button"
-          ref={(node) => { chipRefs.current.all = node }}
           className={`day-chip ${selected === null ? 'active' : ''}`}
           aria-pressed={selected === null}
+          aria-label="All days, full trip"
           onClick={() => selectDay(null)}
         >
-          <span className="day-chip-date">All days</span>
-          <span className="day-chip-title">Full trip</span>
+          <span className="day-chip-kicker">All</span>
+          <span className="day-chip-date">11 days</span>
         </button>
         {itineraryDays.map((day, index) => (
           <button
             key={day.date}
             type="button"
-            ref={(node) => { chipRefs.current[index] = node }}
             className={`day-chip ${selected === index ? 'active' : ''}`}
             aria-pressed={selected === index}
+            aria-label={`Day ${index + 1}, ${day.date}, ${day.title}`}
             onClick={() => selectDay(index)}
           >
+            <span className="day-chip-kicker">Day {index + 1}</span>
             <span className="day-chip-date">{day.date.replace(' Dec', '')}</span>
             <span className="day-chip-title">{day.title}</span>
           </button>
