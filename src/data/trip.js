@@ -12,8 +12,31 @@ export const sydneyNotices = [
     body: 'Collect the RAV4 Hybrid at the Sydney Airport terminal on 22 December at 10:30 pm (confirmation 31696573AU6). The counter is open 6:00 am–11:00 pm, so the pickup sits 30 minutes before close. The cruise should be back by about 8:15 pm; leave the wharf promptly and aim to reach Avis by 10:00 pm.'
   },
   {
+    title: 'Keep the RAV4 on sealed roads',
+    body: 'RentalCover Full Protection is paid, A$88.26, for 22–29 December, with a A$100,000 limit. It excludes off-road driving and sand. At Stockton Dunes the quad bikes go onto the sand. The RAV4 stays on sealed roads. Every driver has to be named on the Avis agreement.'
+  },
+  {
     title: 'Overnight parking — Wilson, 383 Kent Street',
     body: 'After the airport pickup, park the Avis car at Wilson Parking, 383 Kent Street, a short walk from the apartment at 355 Kent Street. It is open all day and the clearance is 2.10 m. The Tuesday night rate (from $17 online, $22 at the gate) needs an exit before 6:00 am. An 8:00 am departure on 23 December is outside that rate, so prepay a stay that covers it, or leave before 6:00 am. This park is not booked yet.'
+  }
+]
+
+export const goldCoastNotices = [
+  {
+    title: 'Headout pass — check the voucher before 26 December',
+    body: 'The 5-day, 4-park pass is purchased for four guests. Booking 35638714, partner reference 6630752. The tickets are in the Headout app. The email shows an experience date of 24 December and also mentions a three-day pass. The product terms say the five days start on first use. Read the QR voucher itself before the first scan on 26 December.'
+  },
+  {
+    title: 'Palmerston Tower lockbox is still to arrive',
+    body: 'The resort will email an online check-in link. The keys go in a lockbox, and the access instructions come after that check-in. The mobile number is already with them. Finish check-in and have the instructions before Christmas Eve. Booking 1785802948. Phone +61 7 5532 0566.'
+  },
+  {
+    title: 'JQ631 now leaves at 12:55 pm Queensland time',
+    body: 'Jetstar’s 7 December email replaced the 1:10 pm departure. JQ631 leaves Gold Coast Airport at 12:55 pm Queensland time and reaches Avalon at 4:10 pm, which is 1:55 pm and 4:10 pm in Hobart. Booking SM6ZSS. Return the Avis car at 10:30 am Queensland time the same morning.'
+  },
+  {
+    title: 'Movie World shares Boxing Day with Sea World',
+    body: 'Saturday 26 December is a highlights visit: Sea World from 10:00 am to 1:00 pm, then Movie World from 2:00 pm to 5:00 pm. Both parks publish 10:00 am–5:00 pm that day. Wet’n’Wild is on the pass and is not in the plan. Paradise Country stays with the boat on Sunday.'
   }
 ]
 
@@ -115,7 +138,7 @@ export const itineraryDays = [
     important: true,
     badges: [{ type: 'confirmed', label: 'Quad bikes · 3 riders' }],
     alerts: [
-      'The Safari Tour is confirmed for Amit, Ashwini and Vasudeo. Alka’s ticket was cancelled and a A$69 refund was processed on 21 November. The bikes are single-rider only, and the dunes are restricted land, so she stays with the car. Call 02 4965 0007 to confirm parking and waiting at 2130 Nelson Bay Road. The Avis car is already with you from Tuesday night.'
+      'The Safari Tour is confirmed for Amit, Ashwini and Vasudeo. Alka’s ticket was cancelled and a A$69 refund was processed on 21 November. The bikes are single-rider only, and the dunes are restricted land, so she stays with the car. Call 02 4965 0007 to confirm parking and waiting at 2130 Nelson Bay Road. The Avis car is already with you from Tuesday night. RentalCover excludes sand, so the RAV4 stays on sealed roads.'
     ],
     schedule: [
       { time: 'Before 8:00 am', text: 'Pack, collect the Avis car from Wilson Parking at 383 Kent Street, and leave. Checkout at the apartment is before 10:00 am. An 8:00 am departure leaves more room than 8:30 am for Christmas traffic. The Wilson night rate only covers an exit before 6:00 am.' },
@@ -128,16 +151,24 @@ export const itineraryDays = [
   },
   {
     date: 'Thu 24 Dec',
-    title: 'Coastal Road Trip',
-    location: 'Port Macquarie → Gold Coast',
+    title: 'Port Macquarie to the Gold Coast',
+    location: 'Port Macquarie → Southport',
     important: true,
-    activities: [
-      'Visit Tacking Point Lighthouse',
-      'Stop at Coffs Harbour Jetty',
-      'Explore Byron Bay',
-      'Continue to Southport, Gold Coast',
-      'Check into Palmerston Tower Resort after 2 pm',
-      '⚠️ The rental is an Avis RAV4 Hybrid — reconfirm it fits the undercover space'
+    badges: [{ type: 'paid', label: 'Resort paid · A$2,046.47' }],
+    alerts: [
+      '8:00 am through Byron Bay is New South Wales time, the same clock as Hobart. The Gold Coast is one hour behind. The 5:00 pm arrival at Palmerston Tower is Queensland time, which is 6:00 pm in Hobart. Skip Tacking Point Lighthouse if it delays the departure. No theme park this evening.'
+    ],
+    schedule: [
+      { time: '8:00 am NSW', text: 'Depart Rotary Lodge, Port Macquarie. Checkout there is before 10:00 am.' },
+      { time: '10:00–10:45 am', text: 'Coffs Harbour Jetty. A short stop.' },
+      { time: '10:45 am–2:30 pm', text: 'Continue north, with lunch and a rest.' },
+      { time: '2:30–3:15 pm', text: 'Byron Bay. A short stop.' },
+      { time: '5:00 pm QLD', text: 'Palmerston Tower Resort, 114 Marine Parade, Southport. Check-in is after 2:00 pm. Booking 1785802948. Voucher DD-2610141818443464. Two-bedroom apartment, four adults, five nights. Paid A$2,046.47.', warning: true },
+      { time: 'Evening', text: 'Unpack, dinner and rest. Phone +61 7 5532 0566.' }
+    ],
+    notes: [
+      'Online check-in is emailed by the resort. The keys go in a lockbox, and the access instructions follow that check-in. The mobile number is already supplied. Have the instructions before Christmas Eve.',
+      'Parking, free Wi-Fi and express check-in are listed benefits. The booking is non-refundable. Confirm the parking space suits the RAV4 Hybrid.'
     ]
   },
   {
@@ -145,53 +176,93 @@ export const itineraryDays = [
     title: 'Christmas Day',
     location: 'Gold Coast',
     special: true,
-    activities: [
-      'Relaxed Christmas morning',
-      'Visit Broadwater Parklands',
-      'Explore Southport waterfront',
-      'Special Christmas meal'
+    badges: [{ type: 'attention', label: 'Parks closed' }],
+    alerts: [
+      'Sea World, Movie World, Wet’n’Wild and Paradise Country are closed on Christmas Day. Times are Queensland time, one hour behind Hobart.'
+    ],
+    schedule: [
+      { time: 'Morning', text: 'Relaxed breakfast at the apartment.' },
+      { time: 'Midday', text: 'Broadwater Parklands and the Southport waterfront.' },
+      { time: 'Lunch', text: 'Christmas lunch. Groceries and the meal need to be arranged before the day.' },
+      { time: 'Afternoon', text: 'Back at the apartment.' }
     ]
   },
   {
     date: 'Sat 26 Dec',
-    title: 'Sea World',
+    title: 'Sea World and Movie World',
     location: 'Gold Coast',
-    activities: [
-      'Full day at Sea World',
-      'Tickets not yet booked'
+    important: true,
+    badges: [{ type: 'purchased', label: 'Headout 4-park pass' }],
+    alerts: [
+      'Both parks publish 10:00 am–5:00 pm on Boxing Day, Queensland time. This is a highlights visit at each park. Before the first scan, read the Headout voucher: the email shows 24 December, and the product terms say the five days start on first use.'
+    ],
+    schedule: [
+      { time: '9:15 am', text: 'Leave Palmerston Tower.' },
+      { time: '9:40 am', text: 'Arrive at Sea World and park.' },
+      { time: '10:00 am–1:00 pm', text: 'Sea World. Marine exhibits, animal viewing and one presentation.' },
+      { time: '1:00–2:00 pm', text: 'Drive to Movie World, with a quick lunch.' },
+      { time: '2:00–5:00 pm', text: 'Movie World. Themed areas, photos, and a show or a couple of priority attractions.' },
+      { time: 'After 5:00 pm', text: 'Return to Southport and relax.' }
+    ],
+    notes: [
+      'The pass is booking 35638714, partner reference 6630752, four guests. It includes Sea World, Movie World, Wet’n’Wild and Paradise Country. Wet’n’Wild is not in this plan. Tickets are in the Headout app. The booking cannot be cancelled or rescheduled.'
     ]
   },
   {
     date: 'Sun 27 Dec',
-    title: 'Warner Bros. Movie World',
+    title: 'Capri boat and Paradise Country',
     location: 'Gold Coast',
-    activities: [
-      'Full day at Warner Bros. Movie World',
-      'Tickets not yet booked'
+    important: true,
+    badges: [{ type: 'paid', label: 'Boat paid · A$209.85' }],
+    alerts: [
+      'Boat and park times are Queensland time. iFLY was discussed for about 5:00 pm and is not booked, so the evening stays free.'
+    ],
+    schedule: [
+      { time: '8:30 am', text: 'Arrive at Capri Boat Hire, 95 Marine Parade, Southport.' },
+      { time: '9:00–11:00 am', text: 'Bow Rider 6, two hours, four adults. Booking 394543559. FareHarbor order GQYTXG. Paid A$209.85.' },
+      { time: '11:00 am–12:00 pm', text: 'Back from the boat, lunch, and the drive to Oxenford.' },
+      { time: '12:00–3:30 pm', text: 'Paradise Country. Published hours from 26 December are 10:00 am–3:30 pm, so this uses the rest of their day.' },
+      { time: 'Evening', text: 'Return to Southport and relax.' }
+    ],
+    notes: [
+      'Keep the boat confirmation handy and check any pre-departure instructions before Sunday.'
     ]
   },
   {
     date: 'Mon 28 Dec',
-    title: 'Sunshine Coast Day Trip',
+    title: 'Noosa day trip',
     location: 'Gold Coast → Noosa → Gold Coast',
-    activities: [
-      'Depart ~6:30 am for Sunshine Coast',
-      'Walk in Noosa National Park (60-90 min)',
-      'Relax at Noosa Main Beach',
-      'Lunch on Hastings Street',
-      'Optional: Visit Mooloolaba',
-      'Return to Southport ~5:30-6 pm'
+    badges: [{ type: 'attention', label: 'Not a booking' }],
+    alerts: [
+      'This day trip is not booked. Times are Queensland time. Noosa is the plan. Mooloolaba stays optional.'
+    ],
+    schedule: [
+      { time: '6:30 am', text: 'Depart Southport.' },
+      { time: '9:00 am', text: 'Arrive Noosa.' },
+      { time: '9:00–10:30 am', text: 'Noosa National Park walk.' },
+      { time: '10:30–11:30 am', text: 'Noosa Main Beach.' },
+      { time: '11:30 am–1:00 pm', text: 'Hastings Street and lunch.' },
+      { time: '1:00–2:00 pm', text: 'A last look around Noosa.' },
+      { time: '2:00 pm', text: 'Start the drive back.' },
+      { time: '5:30–6:00 pm', text: 'Target arrival at Southport.' }
     ]
   },
   {
     date: 'Tue 29 Dec',
-    title: 'Return Home',
+    title: 'Return home',
     location: 'Gold Coast → Avalon',
-    activities: [
-      'Checkout from Palmerston Tower before 10 am',
-      'Return the Avis car at Gold Coast Airport by 10:30 am',
-      'Flight JQ631: Gold Coast 1:10 pm → Avalon 4:25 pm',
-      'Booking ref: SM6ZSS'
+    important: true,
+    badges: [{ type: 'paid', label: 'Flight booked' }],
+    alerts: [
+      'JQ631 now leaves at 12:55 pm Queensland time, which is 1:55 pm in Hobart, and lands at Avalon at 4:10 pm. The earlier 1:10 pm departure is superseded. Leave the apartment before 9:30 am for holiday traffic.'
+    ],
+    schedule: [
+      { time: '8:30–9:00 am', text: 'Breakfast and packing. Queensland time.' },
+      { time: 'Before 9:30 am', text: 'Final look around the apartment and leave.' },
+      { time: 'Before 10:00 am', text: 'Check out of Palmerston Tower.' },
+      { time: '10:30 am', text: 'Return the Avis RAV4 at Gold Coast Airport. Confirmation 31696573AU6.' },
+      { time: '12:55 pm QLD', text: 'Jetstar JQ631 departs. Booking SM6ZSS. Four adults. 70 kg checked baggage.', warning: true },
+      { time: '4:10 pm', text: 'Arrive Avalon. That arrival is Victoria time, the same clock as Hobart.' }
     ]
   }
 ]
@@ -217,10 +288,12 @@ export const confirmedBookings = [
     name: 'Return Flight — Jetstar JQ631',
     date: 'Tuesday 29 December 2026',
     details: [
-      'Gold Coast 1:10 pm → Avalon 4:25 pm',
+      'Gold Coast 12:55 pm Queensland time → Avalon 4:10 pm',
+      '12:55 pm Queensland is 1:55 pm in Hobart. Avalon arrival is on the Hobart clock.',
       'Booking reference: SM6ZSS',
       '4 adults',
-      '70 kg checked baggage'
+      '70 kg checked baggage',
+      'Jetstar’s 7 December email replaced the 1:10 pm departure.'
     ],
     price: '$675.49',
     status: 'Paid',
@@ -264,10 +337,14 @@ export const confirmedBookings = [
     date: '24–29 December 2026',
     details: [
       '114 Marine Parade, Southport QLD 4215',
-      '5 nights',
+      '5 nights · check-in after 2:00 pm on 24 Dec · check-out before 10:00 am on 29 Dec',
       'Two-bedroom apartment, 4 adults',
-      'One undercover parking space',
-      '⚠️ Reconfirm the space for the Avis RAV4 Hybrid',
+      'Booking ID: 1785802948',
+      'Voucher: DD-2610141818443464',
+      'Parking, free Wi-Fi and express check-in are listed benefits',
+      '⚠️ Finish online check-in and get the lockbox instructions before Christmas Eve',
+      '⚠️ Confirm the parking space suits the RAV4 Hybrid',
+      'Phone: +61 7 5532 0566',
       'Non-refundable'
     ],
     price: '$2,046.47',
@@ -282,6 +359,9 @@ export const confirmedBookings = [
       'Confirmation: 31696573AU6',
       'Automatic · unlimited kilometres',
       'Loss Damage Waiver included · Excess Reduction declined',
+      'RentalCover Full Protection paid, A$88.26, 22–29 December, limit A$100,000',
+      '⚠️ RentalCover excludes sand and off-road driving. Keep the RAV4 on sealed roads.',
+      'Every driver must be named on the Avis agreement.',
       'Pickup: Sydney Airport terminal, 22 December, 10:30 pm',
       '⚠️ Counter hours 6:00 am–11:00 pm. Pickup is 30 minutes before close.',
       'Return: Gold Coast Airport, 29 December, 10:30 am',
@@ -340,6 +420,51 @@ export const confirmedBookings = [
     price: '3 riders',
     status: 'Confirmed',
     icon: '🏍️'
+  },
+  {
+    category: 'Activity',
+    name: 'Headout 5-day, 4-park pass',
+    date: 'First use planned 26 December 2026',
+    details: [
+      'Booking 35638714 · partner reference 6630752',
+      'Four guests. Tickets are in the Headout app.',
+      'Sea World, Movie World, Wet’n’Wild and Paradise Country',
+      'Product terms: five consecutive days from first use',
+      '⚠️ The email shows an experience date of 24 December and also mentions a three-day pass. Read the voucher before the first scan.',
+      'The booking cannot be cancelled or rescheduled.'
+    ],
+    price: 'Purchased',
+    status: 'Purchased',
+    icon: '🎢'
+  },
+  {
+    category: 'Activity',
+    name: 'Capri Boat Hire — Bow Rider 6',
+    date: 'Sunday 27 December 2026',
+    details: [
+      '9:00–11:00 am Queensland time. Two hours. Four adults.',
+      '95 Marine Parade, Southport',
+      'Booking number: 394543559',
+      'FareHarbor order: GQYTXG',
+      'Arrive by 8:30 am'
+    ],
+    price: '$209.85',
+    status: 'Paid',
+    icon: '🚤'
+  },
+  {
+    category: 'Insurance',
+    name: 'RentalCover Full Protection',
+    date: '22–29 December 2026',
+    details: [
+      'A$88.26 paid. Limit A$100,000.',
+      'Covers the Avis rental, confirmation 31696573AU6',
+      '⚠️ Sand and off-road driving are excluded. The RAV4 stays on sealed roads, including at Stockton.',
+      'All drivers must be named on the Avis agreement.'
+    ],
+    price: '$88.26',
+    status: 'Paid',
+    icon: '🛡️'
   }
 ]
 
@@ -388,6 +513,45 @@ export const requiresConfirmation = [
     price: 'A$69 refund',
     status: 'Needs Confirmation',
     icon: '💳'
+  },
+  {
+    category: 'Activity',
+    name: 'Headout voucher before first entry',
+    date: 'Before 26 December 2026',
+    details: [
+      'Open the QR voucher in the Headout app.',
+      'Confirm the first scan can be 26 December.',
+      'The email’s 24 December experience date and the three-day wording need to match that voucher.'
+    ],
+    price: 'Check app',
+    status: 'Needs Confirmation',
+    icon: '🎟️'
+  },
+  {
+    category: 'Accommodation',
+    name: 'Palmerston Tower online check-in',
+    date: 'Before 24 December 2026',
+    details: [
+      'The resort emails the check-in link.',
+      'Lockbox instructions come after online check-in is completed.',
+      'The mobile number is already supplied. Do not treat the instructions as sent until they arrive.',
+      'Phone: +61 7 5532 0566'
+    ],
+    price: 'Pending',
+    status: 'Needs Confirmation',
+    icon: '🔑'
+  },
+  {
+    category: 'Parking',
+    name: 'Palmerston Tower parking space',
+    date: '24–29 December 2026',
+    details: [
+      'Parking is listed as a benefit on the Agoda confirmation.',
+      'Confirm the space suits the Avis RAV4 Hybrid before arrival.'
+    ],
+    price: 'Confirm',
+    status: 'Needs Confirmation',
+    icon: '🅿️'
   }
 ]
 
@@ -421,19 +585,25 @@ export const notBooked = [
   },
   {
     category: 'Activity',
-    name: 'Sea World',
-    date: '26 December 2026',
-    details: ['Full day', 'Gold Coast'],
+    name: 'Wet’n’Wild',
+    date: 'Covered by the Headout pass',
+    details: [
+      'On the 4-park pass, and not placed on any day.',
+      'The plan leaves it unused so Noosa, the boat and Paradise Country stay as they are.'
+    ],
     status: 'Not Booked',
-    icon: '🐬'
+    icon: '💦'
   },
   {
     category: 'Activity',
-    name: 'Warner Bros. Movie World',
-    date: '27 December 2026',
-    details: ['Full day', 'Gold Coast'],
+    name: 'iFLY Gold Coast',
+    date: 'Discussed for 27 December',
+    details: [
+      'Talked about as a surprise for Ashwini around 5:00 pm.',
+      'No booking confirmation. It is not in the schedule.'
+    ],
     status: 'Not Booked',
-    icon: '🎬'
+    icon: '🪂'
   }
 ]
 
@@ -445,11 +615,13 @@ export const knownCosts = [
   { item: 'Gold Coast — Palmerston Tower (5 nights)', amount: 2046.47, category: 'Accommodation' },
   { item: 'Avis RAV4 Hybrid (estimated total)', amount: 404.45, category: 'Transport' },
   { item: 'Sunset harbour cruise (paid)', amount: 308.18, category: 'Activities' },
-  { item: 'Taronga Zoo ferry and entry (due 17 Dec)', amount: 320.00, category: 'Activities' }
+  { item: 'Taronga Zoo ferry and entry (due 17 Dec)', amount: 320.00, category: 'Activities' },
+  { item: 'Capri Boat Hire (paid)', amount: 209.85, category: 'Activities' },
+  { item: 'RentalCover Full Protection (paid)', amount: 88.26, category: 'Transport' }
 ]
 
 export const budgetNote =
-  'Avis A$404.45 is the estimated total on confirmation 31696573AU6, with a pre-authorisation at pickup. Taronga A$320 is the automatic charge on 17 December. The 3 Attraction Pass is purchased, and its price was not on the summary used here, so it is not in this total. Quad Bike King is confirmed for three riders. The A$69 refund for Alka’s cancelled ticket is not subtracted here, because the original quad fare was never in this list. Wilson Parking at 383 Kent Street is the overnight plan for 22 December and is not booked, so it is not in this total either.'
+  'Avis A$404.45 is the estimated total on confirmation 31696573AU6, with a pre-authorisation at pickup. RentalCover A$88.26 is the separate protection premium. Taronga A$320 is the automatic charge on 17 December. The 3 Attraction Pass and the Headout 4-park pass are purchased, and neither price was on the summary used here, so they are not in this total. Quad Bike King is confirmed for three riders. The A$69 refund for Alka’s cancelled ticket is not subtracted here, because the original quad fare was never in this list. Wilson Parking at 383 Kent Street is the overnight plan for 22 December and is not booked, so it is not in this total either.'
 
 export const checklistCategories = [
   {
@@ -471,9 +643,9 @@ export const checklistCategories = [
     category: 'Before Departure',
     items: [
       { id: 201, text: 'Check in for outbound flight JQ608 (UPJVJW)', completed: false },
-      { id: 202, text: 'Check in for return flight JQ631 (SM6ZSS)', completed: false },
+      { id: 202, text: 'Check in for return flight JQ631 (SM6ZSS). It now departs Gold Coast at 12:55 pm Queensland time', completed: false },
       { id: 203, text: 'Pack three checked bags (25 kg, 25 kg and 20 kg) and four under-seat personal items', completed: false },
-      { id: 204, text: 'Save the Agoda, cruise, attraction-pass and Avis confirmations', completed: false }
+      { id: 204, text: 'Save the Agoda, cruise, attraction-pass, Headout, Capri, Palmerston and Avis confirmations', completed: false }
     ]
   },
   {
@@ -487,7 +659,9 @@ export const checklistCategories = [
       { id: 305, text: '3 Attraction Pass 622229688, plus time slots 622229771 and 622229866', completed: false },
       { id: 306, text: 'Cruise order RHJQG0G — Aquarium Wharf, 6:45 pm', completed: false },
       { id: 307, text: 'Quad Bike King Q055592 — three riders, check-in 11:30 am', completed: false },
-      { id: 308, text: 'Rotary Lodge confirmation 2579009229', completed: false }
+      { id: 308, text: 'Rotary Lodge confirmation 2579009229', completed: false },
+      { id: 309, text: 'Palmerston Tower booking 1785802948, voucher DD-2610141818443464', completed: false },
+      { id: 310, text: 'Headout pass 35638714 and Capri boat order GQYTXG', completed: false }
     ]
   },
   {
@@ -505,20 +679,23 @@ export const checklistCategories = [
   },
   {
     id: 5,
-    category: 'Still to Book',
+    category: 'Gold Coast — remaining actions',
     items: [
-      { id: 501, text: 'Book Sea World tickets for 26 Dec', completed: false },
-      { id: 502, text: 'Book Warner Bros. Movie World tickets for 27 Dec', completed: false }
+      { id: 501, text: 'Headout app — read the voucher and confirm the first entry can be 26 December, despite the 24 December date on the email', completed: false },
+      { id: 502, text: 'Palmerston Tower — complete online check-in and get the lockbox instructions before Christmas Eve', completed: false },
+      { id: 503, text: 'Palmerston Tower — confirm the included parking space suits the RAV4 Hybrid', completed: false },
+      { id: 504, text: 'Capri boat — keep order GQYTXG handy and check any pre-departure instructions. 27 Dec, 9:00 am, 95 Marine Parade', completed: false },
+      { id: 505, text: 'Wet’n’Wild is on the pass and not in the plan. Only change that if you want to drop something else', completed: false },
+      { id: 506, text: 'Buy Christmas groceries and sort lunch before 25 December. The theme parks are closed that day', completed: false }
     ]
   },
   {
     id: 6,
     category: 'Departure Day',
     items: [
-      { id: 601, text: 'Checkout from Palmerston Tower before 10 am', completed: false },
-      { id: 602, text: 'Return the Avis car at Gold Coast Airport by 10:30 am', completed: false },
-      { id: 603, text: 'Check the departure gate for JQ631', completed: false },
-      { id: 604, text: 'Arrive at the airport 2 hours before departure', completed: false }
+      { id: 601, text: 'Leave Palmerston Tower before 9:30 am Queensland time and check out before 10:00 am', completed: false },
+      { id: 602, text: 'Return the Avis car at Gold Coast Airport at 10:30 am Queensland time', completed: false },
+      { id: 603, text: 'JQ631 departs 12:55 pm Queensland time (1:55 pm Hobart). Check the gate and download the boarding pass', completed: false }
     ]
   }
 ]

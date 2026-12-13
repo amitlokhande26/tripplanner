@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react'
 import './Itinerary.css'
-import SydneyNotices from './SydneyNotices'
+import SydneyNotices, { GoldCoastNotices } from './SydneyNotices'
 import { itineraryDays } from '../data/trip'
 
 function Itinerary() {
@@ -59,6 +59,7 @@ function Itinerary() {
       </nav>
 
       {selected === null && <SydneyNotices />}
+      {selected === null && <GoldCoastNotices />}
 
       <div className="timeline">
         {visibleDays.map(({ day, index }) => (
