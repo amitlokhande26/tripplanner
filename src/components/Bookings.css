@@ -173,8 +173,14 @@
   letter-spacing: 0.03em;
 }
 
-.booking-status.paid {
+.booking-status.paid,
+.booking-status.purchased {
   background: #059669;
+  color: white;
+}
+
+.booking-status.reserved {
+  background: var(--forest-green);
   color: white;
 }
 

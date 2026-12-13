@@ -1,0 +1,52 @@
+.watch-section {
+  margin-bottom: 2.5rem;
+}
+
+.watch-section h2 {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  text-align: center;
+  color: var(--forest-green);
+  margin-bottom: 0.6rem;
+}
+
+.watch-intro {
+  text-align: center;
+  color: var(--dark-green);
+  opacity: 0.8;
+  margin-bottom: 1.25rem;
+  max-width: 40rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.watch-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+.watch-card {
+  background: white;
+  border-radius: 12px;
+  padding: 1.35rem 1.4rem 1.45rem;
+  border-left: 4px solid var(--terracotta);
+  box-shadow: 0 2px 15px rgba(45, 71, 57, 0.08);
+}
+
+.watch-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.55rem;
+  color: var(--forest-green);
+}
+
+.watch-card p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--dark-green);
+}
+
+@media (max-width: 768px) {
+  .watch-grid {
+    grid-template-columns: 1fr;
+  }
+}

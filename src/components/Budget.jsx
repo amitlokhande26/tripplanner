@@ -1,20 +1,10 @@
 import { useState, useEffect } from 'react'
 import './Budget.css'
+import { knownCosts, budgetNote } from '../data/trip'
 
 function Budget() {
   const [expenses, setExpenses] = useState([])
   const [newExpense, setNewExpense] = useState({ description: '', amount: '' })
-
-  const knownCosts = [
-    { item: 'Outbound Flight (JQ608)', amount: 533.96, category: 'Transport' },
-    { item: 'Return Flight (JQ631)', amount: 675.49, category: 'Transport' },
-    { item: 'Sydney Accommodation (4 nights)', amount: 1312.34, category: 'Accommodation' },
-    { item: 'Port Macquarie Accommodation (1 night)', amount: 227.78, category: 'Accommodation' },
-    { item: 'Gold Coast Accommodation (5 nights)', amount: 2046.47, category: 'Accommodation' },
-    { item: 'Hertz Car Rental', amount: 1457.72, category: 'Transport' },
-    { item: 'Uber to Hertz (estimate)', amount: 70.00, category: 'Transport' },
-    { item: 'Taronga Zoo (scheduled payment)', amount: 320.00, category: 'Activities' }
-  ]
 
   const totalKnownCosts = knownCosts.reduce((sum, item) => sum + item.amount, 0)
 
@@ -141,9 +131,10 @@ function Budget() {
       <div className="known-costs-section">
         <h3>Known & Scheduled Costs</h3>
         <p className="section-note">
-          Includes confirmed bookings, scheduled payments, and estimates. 
-          Excludes unbooked activities, fuel, tolls, meals, and incidentals.
+          Includes confirmed bookings, the Avis estimate, and the Taronga charge due on 17 December.
+          Excludes fuel, tolls, meals, incidentals, and activities whose price is not on file.
         </p>
+        <p className="section-note">{budgetNote}</p>
         <div className="costs-table">
           {knownCosts.map((cost, index) => (
             <div key={index} className="cost-row">

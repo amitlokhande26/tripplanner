@@ -182,9 +182,80 @@
   margin-top: 1rem;
 }
 
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.badge.paid,
+.badge.purchased,
 .badge.confirmed {
   background: linear-gradient(135deg, #059669, #10b981);
   color: white;
+}
+
+.badge.pending {
+  background: #2563eb;
+  color: white;
+}
+
+.badge.attention {
+  background: #d97706;
+  color: white;
+}
+
+.day-alert {
+  background: #fffbeb;
+  border: 1px solid #fcd34d;
+  border-radius: 8px;
+  padding: 0.9rem 1rem;
+  margin: 0.25rem 0 1rem;
+  color: #92400e;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+
+.schedule {
+  list-style: none;
+  margin: 0.5rem 0 0.25rem;
+}
+
+.schedule li {
+  display: grid;
+  grid-template-columns: minmax(7.5rem, 10.5rem) 1fr;
+  gap: 0.35rem 0.85rem;
+  align-items: baseline;
+  padding: 0.7rem 0;
+  border-bottom: 1px solid rgba(45, 71, 57, 0.06);
+}
+
+.schedule li:last-child {
+  border-bottom: none;
+}
+
+.schedule-time {
+  font-weight: 600;
+  color: var(--terracotta);
+  font-size: 0.9rem;
+}
+
+.schedule-text {
+  color: var(--dark-green);
+  line-height: 1.55;
+}
+
+.schedule li.warning .schedule-text {
+  color: #92400e;
+  font-weight: 500;
+}
+
+.day-note {
+  margin-top: 0.85rem;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--dark-green);
+  opacity: 0.85;
 }
 
 @media (max-width: 768px) {
@@ -211,5 +282,10 @@
   
   .day-header h4 {
     font-size: 1.25rem;
+  }
+
+  .schedule li {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
   }
 }
